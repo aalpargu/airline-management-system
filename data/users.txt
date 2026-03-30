@@ -1,0 +1,8 @@
+# User Data File - Do Not Edit Manually
+# Format: userId|username|password|fullName|email|registrationDate
+U001|Alpargu|123|Ali İhsan Alpargu|asdasd|2026-01-08
+U002|Ahmet|123|Polattağ|asdasdasd|2026-01-08
+U003|Muammer|123|Muammer Çavuşoğlu|asd|2026-01-08
+U004|yunus|123|Yunus Bilge|yunus@gmail.com|2026-01-08
+U005|Ulaş|123|Ulaş Sezgin|sezgin@gmail.com|2026-01-08
+U006|mehmet|123|mehmet kılıç|mehmet@gmail.com|2026-01-08

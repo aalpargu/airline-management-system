@@ -1,0 +1,3 @@
+# Ticket Data File - Do Not Edit Manually
+# Format: ticketId|reservationCode|price|baggageAllowance|baggageId|baggageWeight|baggageExtraFee
+TKT-E8D675ED|3E50B8|100.0|15|BAG-TKT-E8D675ED|15.0|0.0

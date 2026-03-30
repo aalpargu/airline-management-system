@@ -1,0 +1,6 @@
+# Flight Data File - Do Not Edit Manually
+# Format: flightNum|departureCity|arrivalCity|distance|date|departureTime|duration|planeId|planeModel
+TK1003|Ankara|Berlin|2200|2026-01-09|08:00:00|200|TC-JVC|Boeing 777
+TK1004|Istanbul|Dubai|3000|2026-01-10|16:00:00|240|TC-JVD|Airbus A350
+TK1005|Izmir|Amsterdam|2500|2026-01-09|11:30:00|210|TC-JVE|Boeing 787
+TK1006|Adana|Diyarbakır|1000|2026-01-31|10:10:00|60|TC-1006|Boeing 777

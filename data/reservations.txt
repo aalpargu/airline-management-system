@@ -1,0 +1,10 @@
+# Reservation Data File - Do Not Edit Manually
+# Format: reservationCode|flightNum|passengerId|passengerName|passengerSurname|passengerContact|seatNum|dateOfReservation|isActive
+2FCF09|TK1003|789|Ahmet|Polat|545|3A|2026-01-07T20:34:14.6917111|true|fff
+7C020D|TK1004|115|Nuri|Mülayim|212|3E|2026-01-07T20:35:10.8240082|true|rrr
+960164|TK1003|123123|Ali İhsan|Alpargu|asd|1A|2026-01-08T16:44:27.3953369|true|Alpargu
+B45780|TK1004|1234|Ahmet|Polattağ|asdasdasd|6A|2026-01-08T16:46:56.5931929|true|Ahmet
+228F87|TK1004|123123|Muammer|Çavuşoğlu|asdadas|11A|2026-01-08T18:21:34.3970348|true|Muammer
+DF092B|TK1003|123123123|Ulaş|Sezgin|sezgin@gmail.com|6A|2026-01-08T20:34:24.8162811|true|Ulaş
+4B8F3F|TK1004|115|mehmet|kılıç|535|3B|2026-01-08T20:46:03.5249089|true|mehmet
+3E50B8|TK1003|123|Admin|Alpargu|123|14D|2026-01-08T21:45:41.7422869|true|Admin User

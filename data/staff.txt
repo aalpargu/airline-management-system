@@ -1,0 +1,7 @@
+# Staff Data File - Do Not Edit Manually
+# Format: staffId|name|surname|email|phone|password|role|hireDate|isActive
+S000|Admin|User|admin@airline.com|+90 555 000 0000|admin|MANAGER|2019-01-01|true
+S001|Ahmet|Yılmaz|ahmet@airline.com|+90 555 111 2233|admin123|MANAGER|2020-01-15|true
+S002|Ayşe|Demir|ayse@airline.com|+90 555 222 3344|staff123|BOOKING_AGENT|2021-03-10|true
+S003|Mehmet|Kaya|mehmet@airline.com|+90 555 333 4455|staff123|CUSTOMER_SERVICE|2022-06-01|true
+S004|Zeynep|Sezgin|zeynep@airline.com|+90 555 444 5566|staff123|BOOKING_AGENT|2023-09-20|true
